@@ -28,6 +28,8 @@ mod utils;
 
 #[actix_web::main]
 async fn main() -> std::io::Result<()> {
+    dotenv::dotenv().ok();
+let config = Config::from_env().expect("Failed to load configuration");
     // Initialize logging
     tracing_subscriber::fmt::init();
     
