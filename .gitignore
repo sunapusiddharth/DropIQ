@@ -1,0 +1,25 @@
+/target
+# Rust build artifacts
+/target/
+/debug/
+/release/
+
+# Cargo package manager files
+**/*.rs.bk
+Cargo.lock
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.iml
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Backup files
+*~
+*.swp

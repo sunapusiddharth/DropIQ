@@ -1,0 +1,63 @@
+[package]
+name = "terabox-storage"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# Web framework
+actix-web = "4.0"
+actix-cors = "0.6.0"
+
+# Authentication
+jsonwebtoken = "8.0"
+oauth2 = "4.0"
+
+# Database
+sqlx = { version = "0.6", features = [
+    "postgres",
+    "runtime-tokio-native-tls",
+    "chrono",
+] }
+chrono = { version = "0.4", features = ["serde"] }
+
+# Encryption
+chacha20poly1305 = "0.9" # Lightweight encryption
+aes-gcm = "0.10"         # Alternative
+
+# Payment processing (example with Razorpay)
+reqwest = { version = "0.11", features = ["json"] }
+
+# Rate limiting
+governor = "0.4"
+
+# Utilities
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+thiserror = "1.0"
+validator = { version = "0.16", features = ["derive"] }
+tracing = "0.1"
+tracing-actix-web = "0.6"
+tracing-subscriber = "0.3"
+uuid = { version = "1.0", features = ["v4"] }
+bytes = "1.0"
+futures-util = "0.3"
+
+# AI/ML dependencies
+tract = "0.18"  # ONNX runtime for local ML
+image = "0.24"  # Image processing
+rust-bert = "0.19"  # NLP capabilities
+tokenizers = "0.13"  # Text tokenization
+
+# For external AI services
+reqwest = { version = "0.11", features = ["json"] }
+serde_json = "1.0"
+async-openai = "0.12"  # OpenAI API client
+
+# Search capabilities
+tantivy = "0.19"  # Full-text search engine
+
+
+[dev-dependencies]
+mockito = "0.31"
+tokio = { version = "1.0", features = ["full"] }
+serde_json = "1.0"
