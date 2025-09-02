@@ -1,4 +1,4 @@
-# Terabox-like Secure Storage Application
+# DropIQ Terabox-like Secure Storage Application
 
 A high-performance, secure cloud storage application built with Rust that combines enterprise-grade security with AI-powered file management capabilities. This application provides a Terabox-like experience with enhanced privacy, advanced search, and intelligent file organization.
 
